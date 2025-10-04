@@ -1,0 +1,5 @@
+{
+  "name": "Ad Creative Studio",
+  "description": "An AI-powered application to generate stunning ad creatives. Upload product and model images, provide instructions, and use preset scenes to generate and refine compelling visuals with Gemini.",
+  "requestFramePermissions": []
+}
